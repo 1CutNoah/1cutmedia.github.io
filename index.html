@@ -1,1710 +1,612 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B32VLWN885"></script>
-    <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-B32VLWN885');
-    </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B32VLWN885"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-B32VLWN885');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1Cut Media — Elite Video Editing</title>
-  <meta name="description" content="Boutique post-production studio for YouTube creators and brands. Long form, short form, and podcast editing. Trusted by creators like Corbin Brown.">
+  <title>1Cut Media — Video editing for YouTube creators and brands</title>
+  <meta name="description" content="1Cut Media is a small post-production studio in Fresno, California. Long-form, short-form and podcast editing for YouTube creators and brands, including Corbin Brown.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://1cutmedia.com">
+  <link rel="canonical" href="https://1cutmedia.com/">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3f2f5">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="1Cut Media">
-  <meta property="og:title" content="1Cut Media - Elite Video Editing">
-  <meta property="og:description" content="Boutique post-production studio for YouTube creators and brands. Long form, short form, and podcast editing. Trusted by creators like Corbin Brown.">
-  <meta property="og:url" content="https://1cutmedia.com">
-  <meta property="og:image" content="https://1cutmedia.com/og-card-v1.jpg">
+  <meta property="og:title" content="1Cut Media — Video editing for YouTube creators and brands">
+  <meta property="og:description" content="Long-form, short-form and podcast editing from a small studio that keeps its roster short on purpose.">
+  <meta property="og:url" content="https://1cutmedia.com/">
+  <meta property="og:image" content="https://1cutmedia.com/og-card-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="1Cut Media - Elite Video Editing">
-  <meta name="twitter:description" content="Boutique post-production studio for YouTube creators and brands. Long form, short form, and podcast editing. Trusted by creators like Corbin Brown.">
-  <meta name="twitter:image" content="https://1cutmedia.com/og-card-v1.jpg">
+  <meta name="twitter:title" content="1Cut Media — Video editing for YouTube creators and brands">
+  <meta name="twitter:description" content="Long-form, short-form and podcast editing from a small studio that keeps its roster short on purpose.">
+  <meta name="twitter:image" content="https://1cutmedia.com/og-card-v2.jpg">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <meta name="color-scheme" content="dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
-  <style>
-    /* ── RESET ── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-
-    /* ── TOKENS ── */
-    :root {
-      color-scheme: dark;
-      --bg:       #0a0a0a;
-      --fg:       #edeae3;
-      --fg-dim:   #888880;
-      --fg-mid:   #b8b4aa;  /* hero-over-shader legibility step */
-      --chrome-mid: #9B8BB0; /* the identity purple, usable as flat color */
-      --fg-faint: #3a3a38;
-      --accent:   #1a1a1a;
-      --border:   #1c1c1a;
-      --surface:  #111110;
-      --syne:     'Syne', sans-serif;
-      --inter:    'Inter', sans-serif;
-    }
-
-    /* ── BASE ── */
-    body {
-      font-family: var(--inter);
-      background: var(--bg);
-      color: var(--fg);
-      overflow-x: hidden;
-      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32' fill='none'%3E%3Cline x1='2' y1='4' x2='25' y2='22' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='2' y1='16' x2='25' y2='5' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='11.5' r='2.5' fill='%230a0a0a' stroke='%23ffffff' stroke-width='1.5'/%3E%3Ccircle cx='25' cy='24' r='5.5' stroke='%23ffffff' stroke-width='1.8'/%3E%3Ccircle cx='25' cy='4' r='4.5' stroke='%23ffffff' stroke-width='1.8'/%3E%3C/svg%3E") 2 4, auto;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
-    a, button, select { cursor: inherit; }
-
-    /* ── CUSTOM CURSOR ── */
-    #cursor { display: none; }
-
-
-    /* ── NAV ── */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      padding: 26px 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      mix-blend-mode: normal;
-      background: rgba(10, 10, 10, 0.72);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(237, 234, 227, 0.06);
-    }
-
-    nav::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to bottom, rgba(10,10,10,0.95) 0%, transparent 100%);
-      pointer-events: none;
-    }
-
-    .nav-logo {
-      font-family: var(--syne);
-      font-size: 15px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      position: relative;
-    }
-
-    .nav-logo span { color: var(--accent); }
-
-    .nav-right { display: flex; align-items: center; gap: 36px; position: relative; }
-
-    .nav-link {
-      font-size: 12.5px;
-      font-weight: 400;
-      color: var(--fg-dim);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      transition: color 0.2s;
-    }
-
-    .nav-link:hover { color: var(--fg); }
-
-    .nav-cta {
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--bg);
-      background: var(--fg);
-      padding: 9px 20px;
-      border-radius: 2px;
-      letter-spacing: 0.04em;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .nav-cta:hover { background: var(--fg); color: var(--bg); }
-
-    /* ── HERO ── */
-    #hero {
-      min-height: calc(100vh - 100px);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 80px 48px 48px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Legibility scrim — the shader is animated, so contrast must come from
-       this layer, not from hoping the plume stays dark under the copy. */
-    #hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      pointer-events: none;
-      background:
-        radial-gradient(120% 95% at 18% 46%, rgba(10,10,10,0.66) 0%, rgba(10,10,10,0.30) 46%, transparent 72%),
-        linear-gradient(to bottom, rgba(10,10,10,0.35), transparent 30%, transparent 78%, rgba(10,10,10,0.5));
-    }
-    .hero-orb { z-index: 0; }
-    #hero > * { position: relative; z-index: 2; }
-
-    /* Gradient orbs */
-    .hero-orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(120px);
-      pointer-events: none;
-      will-change: transform;
-    }
-
-    .hero-orb-1 {
-      width: 700px;
-      height: 700px;
-      top: -200px;
-      right: -100px;
-      background: radial-gradient(circle, rgba(88,28,220,0.18) 0%, transparent 70%);
-      animation: orbDrift1 18s ease-in-out infinite;
-    }
-
-    .hero-orb-2 {
-      width: 500px;
-      height: 500px;
-      bottom: 100px;
-      left: -150px;
-      background: radial-gradient(circle, rgba(255,255,255,0.10) 0%, transparent 70%);
-      animation: orbDrift2 14s ease-in-out infinite;
-    }
-
-    .hero-orb-3 {
-      width: 400px;
-      height: 400px;
-      top: 30%;
-      left: 40%;
-      background: radial-gradient(circle, rgba(20,180,160,0.10) 0%, transparent 70%);
-      animation: orbDrift3 20s ease-in-out infinite;
-    }
-
-    @keyframes orbDrift1 {
-      0%,100% { transform: translate(0,0) scale(1); }
-      33%      { transform: translate(-60px, 80px) scale(1.08); }
-      66%      { transform: translate(40px, -40px) scale(0.94); }
-    }
-
-    @keyframes orbDrift2 {
-      0%,100% { transform: translate(0,0) scale(1); }
-      50%      { transform: translate(80px, -60px) scale(1.12); }
-    }
-
-    @keyframes orbDrift3 {
-      0%,100% { transform: translate(0,0); }
-      40%      { transform: translate(-80px, 60px); }
-      70%      { transform: translate(60px, -30px); }
-    }
-
-    /* Film grain */
-    .hero-grain {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      z-index: 1;
-      opacity: 0.055;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
-      background-size: 200px;
-      animation: grainShift 0.5s steps(1) infinite;
-    }
-
-    @keyframes grainShift {
-      0%  { background-position: 0 0; }
-      20% { background-position: -50px 30px; }
-      40% { background-position: 20px -60px; }
-      60% { background-position: -30px 10px; }
-      80% { background-position: 60px -20px; }
-    }
-
-    /* Accent line sweep */
-    .hero-line-accent {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      height: 1px;
-      width: 0;
-      background: linear-gradient(to right, transparent, var(--accent), transparent);
-      animation: lineSweep 3.5s ease-out 0.3s forwards;
-    }
-
-    @keyframes lineSweep {
-      0%   { width: 0; opacity: 0; }
-      10%  { opacity: 1; }
-      100% { width: 100%; opacity: 0.35; }
-    }
-
-    /* Accent "No Misses" */
-    .hero-line-inner.accent { color: var(--accent); }
-
-    /* Marquee */
-    .marquee-strip {
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      overflow: hidden;
-      padding: 14px 0;
-      background: var(--surface);
-    }
-
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: marqueeScroll 22s linear infinite;
-    }
-
-    .marquee-track:hover { animation-play-state: paused; }
-
-    @keyframes marqueeScroll {
-      from { transform: translateX(0); }
-      to   { transform: translateX(-50%); }
-    }
-
-    .marquee-item {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      padding: 0 32px;
-      font-family: var(--syne);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      white-space: nowrap;
-    }
-
-    .marquee-item span {
-      color: var(--fg-dim);
-      font-size: 16px;
-      line-height: 1;
-    }
-
-    .hero-label {
-      font-size: 11px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      margin-bottom: 28px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-
-    .hero-label::before {
-      content: '';
-      width: 32px;
-      height: 1px;
-      background: var(--fg-dim);
-    }
-
-    .hero-label.visible { opacity: 1; transform: translateY(0); }
-
-    .hero-headline {
-      font-family: var(--syne);
-      font-weight: 800;
-      font-size: clamp(52px, 8.5vw, 132px);
-      line-height: 0.92;
-      letter-spacing: -0.03em;
-      margin-bottom: 36px;
-    }
-
-    .hero-line {
-      display: block;
-      overflow: hidden;
-    }
-
-    .hero-line-inner {
-      display: block;
-      transform: translateY(105%);
-      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .hero-line-inner.visible { transform: translateY(0); }
-    .hero-line:nth-child(2) .hero-line-inner { transition-delay: 0.08s; }
-    .hero-line:nth-child(3) .hero-line-inner { transition-delay: 0.16s; }
-
-    .hero-line .dim { color: var(--fg-dim); }
-
-    .hero-bottom {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      border-top: 1px solid var(--border);
-      padding-top: 32px;
-      gap: 24px;
-    }
-
-    .hero-sub {
-      max-width: 520px;
-      font-size: 17px;
-      font-weight: 300;
-      color: var(--fg-mid);
-      text-shadow: 0 1px 3px rgba(10,10,10,0.55), 0 2px 22px rgba(10,10,10,0.45);
-      line-height: 1.7;
-      margin-bottom: 44px;
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.7s ease 0.55s, transform 0.7s ease 0.55s;
-    }
-
-    .hero-sub.visible { opacity: 1; transform: translateY(0); }
-
-    .hero-sub strong { color: var(--fg); font-weight: 500; }
-
-    .hero-buttons {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.7s ease 0.7s, transform 0.7s ease 0.7s;
-    }
-
-    .hero-buttons.visible { opacity: 1; transform: translateY(0); }
-
-    .hero-btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--syne);
-      font-size: 14px;
-      font-weight: 700;
-      background: var(--fg);
-      color: var(--bg);
-      padding: 16px 32px;
-      border-radius: 999px;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .hero-btn-primary:hover { background: var(--fg); color: var(--bg); }
-
-    .hero-btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      font-family: var(--syne);
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--fg);
-      border: 1px solid var(--fg-faint);
-      padding: 16px 32px;
-      border-radius: 999px;
-      transition: border-color 0.2s, color 0.2s;
-    }
-
-    .hero-btn-secondary:hover { border-color: var(--fg); }
-
-    .arrow { display: inline-block; transition: transform 0.2s; }
-
-    /* ── SCROLL REVEAL ── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.65s ease, transform 0.65s ease;
-    }
-
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    .reveal-line {
-      overflow: hidden;
-    }
-
-    .reveal-line-inner {
-      transform: translateY(100%);
-      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .reveal-line-inner.visible { transform: translateY(0); }
-
-    /* ── SECTION BASE ── */
-    section { padding: 120px 48px; }
-
-    /* Legibility floors — the shader is FIXED behind the whole page and
-       animated; content sections must never gamble on plume position. */
-    #about, #services, #work, #contact, footer { background: rgba(10, 10, 10, 0.85); }
-
-    .section-tag {
-      font-size: 10.5px;
-      font-weight: 500;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      margin-bottom: 64px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .section-tag::after {
-      content: '';
-      flex: 1;
-      max-width: 48px;
-      height: 1px;
-      background: var(--fg-faint);
-    }
-
-    /* ── ABOUT STRIP ── */
-    #about {
-      padding: 72px 48px;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .about-inner {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 80px;
-      align-items: start;
-    }
-
-    .about-left {
-      padding-top: 6px;
-    }
-
-    .about-eyebrow {
-      font-size: 10.5px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      margin-bottom: 16px;
-    }
-
-    .about-stat {
-      font-family: var(--syne);
-      font-size: clamp(32px, 9vw, 52px);
-      font-weight: 800;
-      line-height: 1;
-      letter-spacing: -0.03em;
-    }
-
-    .about-stat span { color: var(--chrome-mid); }
-
-    .about-right {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .about-statement {
-      font-family: var(--syne);
-      font-size: clamp(22px, 2.8vw, 36px);
-      font-weight: 700;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-    }
-
-    .about-body {
-      font-size: 15px;
-      font-weight: 300;
-      color: var(--fg-dim);
-      line-height: 1.8;
-      max-width: 560px;
-    }
-
-    /* ── SERVICES ── */
-    #services { border-bottom: 1px solid var(--border); }
-
-    .services-list { display: flex; flex-direction: column; }
-
-    .service-item {
-      display: grid;
-      grid-template-columns: 64px 1fr auto;
-      align-items: center;
-      padding: 40px 0;
-      border-top: 1px solid var(--border);
-      gap: 40px;
-      transition: border-color 0.3s;
-      cursor: inherit;
-    }
-
-    .service-item:last-child { border-bottom: 1px solid var(--border); }
-
-    .service-num {
-      font-family: var(--syne);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--fg-faint);
-      letter-spacing: 0.1em;
-      transition: color 0.3s;
-    }
-
-    .service-body { }
-
-    .service-name {
-      font-family: var(--syne);
-      font-size: clamp(26px, 3.5vw, 48px);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1;
-      margin-bottom: 12px;
-      transition: color 0.3s;
-    }
-
-    .service-desc {
-      font-size: 14.5px;
-      font-weight: 300;
-      color: var(--fg-dim);
-      line-height: 1.6;
-      max-width: 480px;
-    }
-
-    .service-arrow {
-      font-size: 28px;
-      color: var(--fg-faint);
-      transition: color 0.3s, transform 0.3s;
-      opacity: 0;
-    }
-
-    .service-item:hover .service-arrow { opacity: 1; color: var(--fg); transform: translate(4px, -4px); }
-    .service-item:hover .service-name  { color: var(--fg); }
-    .service-item:hover .service-num   { color: var(--fg-dim); }
-
-    /* ── WORK ── */
-    #work { border-bottom: 1px solid var(--border); }
-
-    .work-header {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      margin-bottom: 64px;
-    }
-
-    .work-title {
-      font-family: var(--syne);
-      font-size: clamp(36px, 4.5vw, 64px);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1;
-    }
-
-    .work-note {
-      font-size: 16px;
-      color: var(--fg-dim);
-      max-width: 260px;
-      text-align: right;
-      line-height: 1.6;
-    }
-
-    .work-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 10px;
-      justify-content: flex-end;
-    }
-
-    .work-tag {
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #ffffff;
-      border: 1px solid rgba(255,255,255,0.4);
-      padding: 7px 16px;
-      border-radius: 999px;
-      white-space: nowrap;
-      box-shadow: 0 0 8px rgba(255,255,255,0.15);
-    }
-
-    .work-tag--accent {
-      color: var(--bg);
-      background: var(--fg);
-      border-color: var(--fg);
-      font-size: 18px;
-      font-weight: 700;
-      padding: 7px 18px;
-      border-radius: 999px;
-      letter-spacing: 0.04em;
-      box-shadow: 0 0 14px rgba(255,255,255,0.45);
-    }
-
-    .work-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      grid-template-rows: auto;
-      gap: 14px;
-    }
-
-    .work-card {
-      background: var(--border);
-      border-radius: 3px;
-      overflow: hidden;
-      position: relative;
-      aspect-ratio: 16/9;
-      cursor: inherit;
-    }
-
-    .work-card:nth-child(1) { grid-column: 1 / 7; }
-    .work-card:nth-child(2) { grid-column: 7 / 13; }
-    .work-card:nth-child(3) { grid-column: 1 / 5; }
-    .work-card:nth-child(4) { grid-column: 5 / 9; }
-    .work-card:nth-child(5) { grid-column: 9 / 13; }
-
-    .work-card-bg {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, #111 0%, #1a1a1a 50%, #0f0f0f 100%);
-      transition: transform 0.5s ease;
-    }
-
-    .work-card:hover .work-card-bg { transform: scale(1.03); }
-
-    .work-card-noise {
-      position: absolute;
-      inset: 0;
-      opacity: 0.04;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
-      background-size: 128px;
-    }
-
-    .work-card-info {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 20px 22px;
-      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-
-    .work-card:hover .work-card-info { opacity: 1; }
-
-    .work-card-label {
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--fg);
-      margin-bottom: 4px;
-    }
-
-    .work-card-title {
-      font-family: var(--syne);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--fg);
-    }
-
-    .work-card-placeholder {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .work-card-icon {
-      width: 36px;
-      height: 36px;
-      border: 1px solid var(--fg-faint);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0.3;
-      transition: opacity 0.3s;
-    }
-
-    .work-card:hover .work-card-icon { opacity: 0.7; }
-
-    .work-card-icon svg { width: 14px; height: 14px; fill: var(--fg); }
-
-    .work-card-coming {
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      transition: color 0.3s;
-    }
-
-    .work-card:hover .work-card-coming { color: var(--fg-dim); }
-
-    /* ── LIVE THUMBNAIL CARDS ── */
-    .work-card--live .work-card-bg {
-      background-size: cover;
-      background-position: center;
-    }
-    .work-card--live .work-card-info {
-      opacity: 1;
-      background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 70%);
-    }
-    .work-card--live .work-card-title {
-      font-size: 13px;
-      line-height: 1.35;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-    .work-card-views {
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--fg);
-      margin-bottom: 4px;
-    }
-
-    /* ── CONTACT ── */
-    #contact { }
-
-    .contact-inner {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 100px;
-      align-items: start;
-    }
-
-    .contact-left { }
-
-    .contact-title {
-      font-family: var(--syne);
-      font-size: clamp(36px, 4vw, 58px);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-      margin-bottom: 24px;
-      overflow: visible;
-      padding-bottom: 10px;
-    }
-
-    .contact-title span { color: var(--accent); }
-
-    .contact-desc {
-      font-size: 15px;
-      font-weight: 300;
-      color: var(--fg-dim);
-      line-height: 1.75;
-      margin-bottom: 48px;
-    }
-
-    .contact-detail {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .contact-detail-item {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .contact-detail-label {
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-    }
-
-    .contact-detail-val {
-      font-size: 14px;
-      color: var(--fg-dim);
-      transition: color 0.2s;
-    }
-
-    .contact-detail-val:hover { color: var(--fg); }
-
-    /* ── FORM ── */
-    .contact-form { display: flex; flex-direction: column; gap: 0; }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0 24px;
-    }
-
-    .form-field {
-      display: flex;
-      flex-direction: column;
-      border-bottom: 1px solid var(--border);
-      padding: 20px 0 6px;
-      transition: border-color 0.2s;
-    }
-
-    .form-field:focus-within { border-color: var(--fg-dim); }
-
-    .form-field label {
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      margin-bottom: 6px;
-      transition: color 0.2s;
-    }
-
-    .form-field:focus-within label { color: var(--fg-dim); }
-
-    .form-field input,
-    .form-field select,
-    .form-field textarea {
-      background: none;
-      border: none;
-      outline: none;
-      color: var(--fg);
-      font-size: 15px;
-      font-family: var(--inter);
-      font-weight: 300;
-      padding: 0;
-      width: 100%;
-      transition: color 0.2s;
-    }
-
-    .form-field input::placeholder,
-    .form-field textarea::placeholder { color: var(--fg-dim); }
-
-    .form-field select {
-      cursor: inherit;
-      appearance: none;
-      -webkit-appearance: none;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23444' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 4px center;
-      padding-right: 20px;
-    }
-
-    .form-field select option { background: #1a1a1a; color: var(--fg); }
-
-    .form-field textarea { resize: none; height: 72px; line-height: 1.6; }
-
-    .form-submit {
-      margin-top: 36px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .form-note {
-      font-size: 12px;
-      color: var(--fg-dim);
-      line-height: 1.5;
-    }
-
-    .submit-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--syne);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      background: var(--fg);
-      color: var(--bg);
-      border: none;
-      padding: 16px 28px;
-      border-radius: 2px;
-      cursor: inherit;
-      transition: background 0.2s;
-      white-space: nowrap;
-    }
-
-    .submit-btn:hover { background: var(--fg); color: var(--bg); }
-    .submit-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-    .submit-btn .btn-arrow { display: inline-block; transition: transform 0.2s; }
-    .submit-btn:hover .btn-arrow { transform: translate(3px, -3px); }
-
-    /* ── MEET BUTTON ── */
-    .meet-divider {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin: 36px 0 24px;
-    }
-
-    .meet-divider::before,
-    .meet-divider::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: var(--fg-faint);
-    }
-
-    .meet-divider span {
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--fg-dim);
-      white-space: nowrap;
-    }
-
-    .meet-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--syne);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      background: transparent;
-      color: var(--fg);
-      border: 1px solid var(--fg-faint);
-      padding: 14px 24px;
-      border-radius: 2px;
-      cursor: inherit;
-      transition: border-color 0.2s, color 0.2s, box-shadow 0.2s;
-      white-space: nowrap;
-      text-decoration: none;
-    }
-
-    .meet-btn:hover {
-      border-color: var(--fg);
-      color: var(--fg);
-      box-shadow: 0 0 14px rgba(255,255,255,0.15);
-    }
-
-    .meet-btn svg { flex-shrink: 0; }
-
-    .form-success {
-      display: none;
-      padding: 32px;
-      border: 1px solid var(--fg-faint);
-      border-radius: 3px;
-      text-align: center;
-    }
-
-    .form-success.show { display: block; }
-
-    .form-success-icon {
-      font-size: 32px;
-      margin-bottom: 12px;
-      color: var(--fg);
-    }
-
-    .form-success h3 {
-      font-family: var(--syne);
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .form-success p {
-      font-size: 14px;
-      font-weight: 300;
-      color: var(--fg-dim);
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 40px 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .footer-logo {
-      font-family: var(--syne);
-      font-size: 14px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-
-    .footer-logo span { color: var(--accent); }
-
-    .footer-center {
-      font-size: 12px;
-      color: var(--fg-dim);
-      letter-spacing: 0.06em;
-    }
-
-    .footer-right {
-      display: flex;
-      gap: 24px;
-    }
-
-    .footer-link {
-      font-size: 12px;
-      color: var(--fg-dim);
-      letter-spacing: 0.05em;
-      transition: color 0.2s;
-    }
-
-    .footer-link:hover { color: var(--fg); }
-
-    /* ── MOBILE ── */
-    @media (max-width: 900px) {
-      nav { padding: 22px 24px; }
-      .nav-link { display: none; }
-      section { padding: 80px 24px; }
-      #hero { padding: 0 24px 32px; min-height: calc(100vh - 220px); }
-      #about { padding: 56px 24px; }
-      .about-inner { grid-template-columns: 1fr; gap: 36px; }
-      .contact-inner { grid-template-columns: 1fr; gap: 48px; }
-      .work-card { grid-column: 1 / -1 !important; }
-      .form-row { grid-template-columns: 1fr; }
-      .work-header { flex-direction: column; align-items: flex-start; gap: 12px; }
-      .work-note { text-align: left; max-width: none; }
-      .work-tags { justify-content: flex-start; }
-      .work-tag { font-size: 10px; padding: 4px 10px; }
-      .work-tag--accent { font-size: 12px; padding: 4px 11px; }
-      footer { flex-direction: column; gap: 16px; text-align: center; }
-      .hero-headline { font-size: clamp(44px, 11vw, 80px); }
-      .hero-bottom { flex-direction: column; align-items: flex-start; }
-      .service-item { grid-template-columns: 48px 1fr; }
-      .service-arrow { display: none; }
-      #cursor-ring { display: none; }
-      body { cursor: auto; }
-    }
-
-    /* ── LAKESHOWYO BLOCK ── */
-    .client-divider {
-      border-top: 1px solid var(--border);
-      margin: 64px 0;
-    }
-
-    .lsy-card {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px 28px;
-      max-width: 480px;
-      transition: border-color 0.2s, background 0.2s;
-    }
-
-    .lsy-card:hover {
-      border-color: rgba(255,255,255,0.3);
-      background: #161615;
-    }
-
-    .lsy-avatar {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      object-fit: cover;
-      flex-shrink: 0;
-    }
-
-    .lsy-info { flex: 1; }
-
-    .lsy-name {
-      font-family: var(--syne);
-      font-weight: 700;
-      font-size: 18px;
-      color: var(--fg);
-    }
-
-    .lsy-handle {
-      font-size: 14px;
-      color: var(--fg-dim);
-      margin-top: 2px;
-    }
-
-    .lsy-meta {
-      font-size: 13px;
-      color: var(--fg);
-      font-weight: 600;
-      margin-top: 8px;
-    }
-
-    .lsy-arrow {
-      font-size: 20px;
-      color: var(--fg-dim);
-      transition: color 0.2s, transform 0.2s;
-    }
-
-    .lsy-card:hover .lsy-arrow {
-      color: var(--fg);
-      transform: translate(3px, -3px);
-    }
-
-    .lsy-quote {
-      margin-top: 20px;
-      max-width: 480px;
-      font-size: 14px;
-      line-height: 1.6;
-      color: var(--fg-dim);
-      font-style: italic;
-      padding-left: 14px;
-      border-left: 2px solid var(--fg-dim);
-    }
-
-    .lsy-quote-attr {
-      margin-top: 6px;
-      font-size: 12px;
-      color: var(--fg-dim);
-      font-style: normal;
-      padding-left: 14px;
-    }
-
-    /* ── OBSIDIAN CHROME SHINE ── */
-    .hero-line-inner.accent,
-    .nav-logo span,
-    .about-stat span,
-    .footer-logo span,
-    .contact-title span {
-      background: linear-gradient(
-        120deg,
-        #7B6B8F 0%,
-        #E0D4F0 20%,
-        #9B8BB0 40%,
-        #F0E6FF 60%,
-        #7B6B8F 80%,
-        #D4C6E8 100%
-      );
-      background-size: 200% auto;
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: chromeShine 10s linear infinite;
-    }
-
-    .hero-line-inner.accent {
-      filter: drop-shadow(0 2px 6px rgba(10, 10, 10, 0.55)) drop-shadow(0 8px 28px rgba(10, 10, 10, 0.35));
-    }
-
-    @keyframes chromeShine {
-      to { background-position: 200% center; }
-    }
-
-    /* ── SHADER BACKGROUND ── */
-    #shader-bg {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-      z-index: 0;
-      pointer-events: auto;
-    }
-
-    #page-content {
-      position: relative;
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    #page-content nav,
-    #page-content a,
-    #page-content button,
-    #page-content form,
-    #page-content input,
-    #page-content select,
-    #page-content textarea,
-    #page-content .service-item,
-    #page-content .marquee-track {
-      pointer-events: auto;
-    }
-
-    .hero-headline,
-    .about-stat,
-    .service-name,
-    .work-title,
-    .contact-title {
-      text-shadow: 0 2px 30px rgba(0,0,0,0.4);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      #shader-bg { display: none; }
-      body { background: #14071f !important; }
-    }
-
-    /* ── SMALL PHONES (iPhone 15 and below) ── */
-    @media (max-width: 390px) {
-      .hero-headline { font-size: clamp(36px, 10vw, 52px); }
-      .about-stat { font-size: clamp(28px, 8vw, 40px); }
-      .about-statement { font-size: clamp(18px, 5vw, 24px); }
-      .work-title { font-size: clamp(36px, 10vw, 52px); }
-      section { padding: 60px 18px; }
-      #hero { padding: 0 18px 48px; }
-      nav { padding: 18px; }
-    }
-  </style>
+  <link rel="preconnect" href="https://img.youtube.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "1Cut Media",
-    "url": "https://1cutmedia.com",
+    "url": "https://1cutmedia.com/",
     "email": "noah@1cutmedia.com",
+    "description": "Post-production studio for YouTube creators and brands: long-form, short-form and podcast editing.",
     "founder": { "@type": "Person", "name": "Noah Gill" },
-    "description": "Boutique post-production studio for YouTube creators and brands — long-form, short-form, and podcast editing.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Fresno", "addressRegion": "CA", "addressCountry": "US" },
+    "areaServed": "Worldwide",
+    "sameAs": ["https://1cutnoah.com"],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Editing Services",
+      "name": "Editing services",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Long-Form Video Editing" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Short-Form Video Editing" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Podcast Editing" } }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Long-form video editing" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Short-form video editing" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Podcast editing" } }
       ]
     }
   }
   </script>
+
+  <style>
+    /* ── Tokens: shared with 1cutnoah.com ─────────────────────────────── */
+    :root {
+      --paper: #f3f2f5; --paper-2: #e9e7ee; --paper-3: #dedbe5;
+      --ink: #16151b; --ink-2: #56535f; --ink-3: #8a8794;
+      --line: #d5d2dc; --line-strong: #b9b5c3;
+      --iris: #4f3f8c; --iris-soft: #cfc6ee;
+      --field: #ffffff;
+      --font: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+      --gutter: clamp(1.25rem, 4.5vw, 5rem);
+      --max: 1440px;
+      --nav-h: 64px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--paper); scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 1rem); }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: var(--font); font-optical-sizing: auto; font-weight: 400;
+      font-size: 1.0625rem; line-height: 1.55;
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+      font-feature-settings: "ss01", "cv11";
+    }
+    h1, h2, h3 { font-weight: 500; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
+    p { text-wrap: pretty; }
+    a { color: inherit; }
+    img { max-width: 100%; }
+    :focus-visible { outline: 2px solid var(--iris); outline-offset: 3px; border-radius: 2px; }
+    ::selection { background: var(--iris-soft); color: var(--ink); }
+
+    .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+    .grid12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); }
+    section { padding-block: clamp(4.5rem, 9vw, 8.5rem); }
+    section + section { border-top: 1px solid var(--line); }
+    .sec-head { row-gap: 1.25rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); align-items: end; }
+    .sec-head h2 { grid-column: 1 / span 5; font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 1.04; }
+    .sec-head p { grid-column: 7 / span 6; margin: 0; color: var(--ink-2); font-size: clamp(1.0625rem, 1.25vw, 1.25rem); line-height: 1.5; max-width: 38em; }
+
+    /* Buttons, links */
+    .btn { display: inline-flex; align-items: center; gap: .5rem; height: 2.875rem; padding: 0 1.375rem; border-radius: 999px;
+      font: inherit; font-size: .9375rem; font-weight: 500; text-decoration: none; border: 1px solid transparent; cursor: pointer;
+      transition: background-color .2s, color .2s, border-color .2s; white-space: nowrap; }
+    .btn-ink { background: var(--ink); color: var(--paper); }
+    .btn-ink:hover { background: var(--iris); }
+    .btn-ghost { border-color: var(--line-strong); color: var(--ink); background: transparent; }
+    .btn-ghost:hover { border-color: var(--ink); }
+    .btn-sm { height: 2.375rem; padding: 0 1.0625rem; font-size: .875rem; }
+    .btn:disabled { opacity: .55; cursor: default; }
+    .textlink { display: inline-flex; align-items: center; gap: .375rem; color: var(--ink); text-decoration: none; font-weight: 500;
+      border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; transition: border-color .2s, color .2s; }
+    .textlink:hover { border-color: var(--iris); color: var(--iris); }
+
+    /* Nav */
+    .nav { position: fixed; inset: 0 0 auto 0; z-index: 50; height: var(--nav-h); border-bottom: 1px solid transparent;
+      transition: background-color .25s, border-color .25s; }
+    .nav.is-scrolled { background: color-mix(in srgb, var(--paper) 82%, transparent); backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%); border-bottom-color: var(--line); }
+    .nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .wordmark { font-weight: 600; font-size: 1.375rem; letter-spacing: -.03em; text-decoration: none; color: var(--ink); line-height: 1; }
+    .wordmark i { font-style: normal; color: var(--iris); }
+    .nav-links { display: flex; align-items: center; gap: clamp(1.25rem, 2.4vw, 2.25rem); }
+    .nav-links a:not(.btn) { font-size: .9375rem; color: var(--ink-2); text-decoration: none; transition: color .2s; }
+    .nav-links a:not(.btn):hover { color: var(--ink); }
+    .nav-burger { display: none; background: none; border: 0; width: 44px; height: 44px; margin-right: -10px; color: var(--ink); cursor: pointer; }
+    .nav-burger span { display: block; width: 22px; height: 1.5px; background: currentColor; margin: 0 auto; transition: transform .25s, opacity .2s; }
+    .nav-burger span + span { margin-top: 6px; }
+    .nav-burger.is-open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .nav-burger.is-open span:nth-child(2) { opacity: 0; }
+    .nav-burger.is-open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+    .menu { position: fixed; inset: 0; z-index: 40; background: var(--paper); padding: calc(var(--nav-h) + 2rem) var(--gutter) 2.5rem;
+      display: flex; flex-direction: column; justify-content: space-between; transform: translateY(-100%);
+      transition: transform .4s cubic-bezier(.32,.72,0,1); visibility: hidden; }
+    .menu.is-open { transform: translateY(0); visibility: visible; }
+    .menu nav { display: flex; flex-direction: column; }
+    .menu nav a { font-size: clamp(2.25rem, 10vw, 3.5rem); font-weight: 500; letter-spacing: -.03em; line-height: 1.1; text-decoration: none;
+      padding: .75rem 0; border-bottom: 1px solid var(--line); }
+    .menu-foot { color: var(--ink-2); font-size: .9375rem; display: grid; gap: .25rem; }
+    .menu-foot a { text-decoration: none; }
+
+    /* Hero */
+    .hero { padding-top: calc(var(--nav-h) + clamp(3.5rem, 8vw, 7rem)); padding-bottom: 0; }
+    .hero-copy { grid-column: 1 / span 8; }
+    .hero h1 { font-size: clamp(2.625rem, 5.4vw, 5.25rem); line-height: 1.0; letter-spacing: -.03em; max-width: 12em; margin-bottom: 1.75rem; }
+    .ready .hero h1 { animation: rise .8s cubic-bezier(.2,.6,.2,1) .05s backwards; }
+    .hero-sub { grid-column: 1 / span 6; color: var(--ink-2); font-size: clamp(1.0625rem, 1.3vw, 1.3125rem); line-height: 1.5; max-width: 30em; margin: 0 0 2.25rem; }
+    .ready .hero-sub { animation: rise .8s cubic-bezier(.2,.6,.2,1) .18s backwards; }
+    .hero-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+    .ready .hero-actions { animation: rise .8s cubic-bezier(.2,.6,.2,1) .3s backwards; }
+    .hero-meta { grid-column: 1 / -1; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.25rem; border-top: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; color: var(--ink-2); font-size: .9375rem; }
+    .ready .hero-meta { animation: fade .8s ease .42s backwards; }
+    .hero-meta strong { color: var(--ink); font-weight: 500; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+    @keyframes fade { from { opacity: 0; } }
+
+    /* Filmstrip: the real uploads, drifting left */
+    .strip-wrap { margin-top: clamp(2.5rem, 5vw, 4rem); overflow: hidden;
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%); }
+    .ready .strip-wrap { animation: fade 1.1s ease .3s backwards; }
+    .strip { display: flex; width: max-content; animation: strip 70s linear infinite; }
+    .strip-wrap:hover .strip { animation-play-state: paused; }
+    .strip a { display: block; width: clamp(240px, 26vw, 420px); margin-right: clamp(.75rem, 1.2vw, 1.25rem); text-decoration: none; }
+    .strip img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--paper-2); }
+    @keyframes strip { to { transform: translateX(-50%); } }
+    .strip-note { padding: 1rem 0 clamp(3rem, 6vw, 5rem); color: var(--ink-3); font-size: .875rem; }
+
+    /* Work */
+    .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 3.5vw, 3rem) clamp(1.25rem, 2.2vw, 2rem); }
+    .work-grid a { display: block; text-decoration: none; color: inherit; }
+    .work-grid .shot { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; border: 1px solid var(--line); background: var(--paper-2); }
+    .work-grid .shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2,.6,.2,1); }
+    .work-grid a:hover .shot img { transform: scale(1.025); }
+    .work-grid figure { margin: 0; }
+    .work-grid figcaption { padding-top: .875rem; }
+    .work-grid h3 { font-size: 1.125rem; font-weight: 500; letter-spacing: -.015em; line-height: 1.25; }
+    .work-grid .meta { display: flex; justify-content: space-between; gap: 1rem; color: var(--ink-2); font-size: .9375rem; margin-top: .3rem; }
+    .work-grid .vc { color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .work-grid .vc:empty { display: none; }
+    .channel { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: clamp(2rem, 4vw, 3rem); padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--ink-2); font-size: .9375rem; }
+    .channel strong { color: var(--ink); font-weight: 500; }
+
+    /* Testimonial */
+    .quote-grid { align-items: start; row-gap: 2rem; }
+    .quote-grid blockquote { grid-column: 1 / span 8; margin: 0; font-size: clamp(1.5rem, 2.6vw, 2.375rem); line-height: 1.2; letter-spacing: -.02em; font-weight: 500; max-width: 24em; }
+    .quote-who { grid-column: 10 / span 3; display: flex; gap: .875rem; align-items: center; text-decoration: none; }
+    .quote-who img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; background: var(--paper-2); border: 1px solid var(--line); }
+    .quote-who .n { font-weight: 500; }
+    .quote-who .h { color: var(--ink-2); font-size: .9375rem; }
+
+    /* Services */
+    .svc-list { border-top: 1px solid var(--line); }
+    .svc { padding: clamp(1.75rem, 3vw, 2.5rem) 0; border-bottom: 1px solid var(--line); align-items: start; }
+    .svc h3 { grid-column: 1 / span 4; font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.1; }
+    .svc p { grid-column: 5 / span 6; margin: 0; color: var(--ink-2); line-height: 1.55; }
+    .svc ul { grid-column: 11 / span 2; margin: 0; padding: 0; list-style: none; color: var(--ink-3); font-size: .9375rem; line-height: 1.6; }
+
+    /* Process */
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.25rem, 2vw, 2rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
+    .step { position: relative; padding-top: 1.25rem; border-top: 1px solid var(--line-strong); }
+    .step::before { content: ""; position: absolute; top: -1px; left: 0; width: 2.25rem; height: 1px; background: var(--iris); }
+    .step .n { font-size: .875rem; color: var(--iris); font-variant-numeric: tabular-nums; }
+    .step h3 { font-size: 1.375rem; margin: .5rem 0 .625rem; }
+    .step p { margin: 0; color: var(--ink-2); font-size: .9375rem; line-height: 1.55; }
+
+    /* About */
+    .about-grid { align-items: start; row-gap: 2.5rem; }
+    .about-grid h2 { grid-column: 1 / span 5; font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 1.04; }
+    .about-body { grid-column: 7 / span 6; }
+    .about-body p { font-size: clamp(1.0625rem, 1.25vw, 1.25rem); line-height: 1.55; margin: 0 0 1.25rem; }
+    .about-body p:last-of-type { margin-bottom: 0; }
+    .facts { grid-column: 1 / span 5; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); max-width: 24rem; }
+    .facts li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); font-size: .9375rem; }
+    .facts li span:first-child { color: var(--ink-2); }
+    .facts a { text-decoration: none; }
+    .facts a:hover { color: var(--iris); }
+
+    /* Contact */
+    .contact-grid { row-gap: 3rem; align-items: start; }
+    .contact-intro { grid-column: 1 / span 5; }
+    .contact-intro h2 { font-size: clamp(2.25rem, 4.2vw, 3.75rem); line-height: 1.02; margin-bottom: 1.25rem; }
+    .contact-intro p { color: var(--ink-2); font-size: clamp(1.0625rem, 1.25vw, 1.25rem); margin: 0 0 2rem; max-width: 26em; }
+    .direct { display: grid; gap: .75rem; justify-items: start; }
+    .direct a.mail { text-decoration: none; color: var(--ink); font-size: 1.0625rem; }
+    .direct a.mail:hover { color: var(--iris); }
+    .form { grid-column: 7 / span 6; display: grid; gap: 1.5rem; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .field { display: grid; gap: .5rem; }
+    .field label { font-size: .875rem; color: var(--ink-2); }
+    .field input, .field select, .field textarea { width: 100%; background: var(--field); border: 1px solid var(--line); border-radius: 8px;
+      padding: .8125rem .9375rem; font: inherit; font-size: 1rem; color: var(--ink); transition: border-color .2s, box-shadow .2s;
+      appearance: none; -webkit-appearance: none; }
+    .field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2356535f' stroke-width='1.5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right .9375rem center; padding-right: 2.5rem; }
+    .field input::placeholder, .field textarea::placeholder { color: var(--ink-3); }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--iris); box-shadow: 0 0 0 3px var(--iris-soft); }
+    .field textarea { min-height: 7.5rem; resize: vertical; }
+    .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    .form-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .form-foot small { color: var(--ink-3); font-size: .875rem; }
+    .form-err { color: #a3262c; font-size: .875rem; margin: 0; display: none; }
+    .sent { grid-column: 7 / span 6; padding: clamp(2rem, 4vw, 3rem); border: 1px solid var(--line); border-radius: 12px; background: var(--field); display: none; }
+    .sent h3 { font-size: 1.75rem; margin-bottom: .5rem; }
+    .sent p { margin: 0; color: var(--ink-2); }
+
+    /* Footer */
+    .foot { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; color: var(--ink-2); font-size: .9375rem; }
+    .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; align-items: center; }
+    .foot nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+    .foot a { text-decoration: none; transition: color .2s; }
+    .foot a:hover { color: var(--ink); }
+
+    /* Responsive */
+    @media (max-width: 1023px) {
+      .sec-head h2, .sec-head p { grid-column: 1 / -1; }
+      .hero-copy { grid-column: 1 / -1; }
+      .svc h3 { grid-column: 1 / -1; margin-bottom: .5rem; }
+      .svc p { grid-column: 1 / span 8; }
+      .svc ul { grid-column: 9 / span 4; }
+      .about-grid h2, .about-body, .facts { grid-column: 1 / -1; }
+      .contact-intro, .form, .sent { grid-column: 1 / -1; }
+      .quote-grid blockquote { grid-column: 1 / -1; }
+      .quote-who { grid-column: 1 / -1; }
+      .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 899px) {
+      :root { --nav-h: 56px; }
+      .nav-links { display: none; }
+      .nav-burger { display: block; }
+      .hero-sub { grid-column: 1 / -1; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .svc p { grid-column: 1 / -1; }
+      .svc ul { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: .5rem; }
+      .strip a { width: clamp(220px, 58vw, 320px); }
+    }
+    @media (max-width: 639px) {
+      .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+      .steps { grid-template-columns: 1fr; }
+      .row2 { grid-template-columns: 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+    }
+    /* After the entrance (or if frames never ran), nothing stays animated */
+    .settled .hero h1, .settled .hero-sub, .settled .hero-actions, .settled .hero-meta, .settled .strip-wrap { animation: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero h1, .hero-sub, .hero-actions, .hero-meta, .strip-wrap { animation: none; }
+      .strip { animation: none; }
+      .strip-wrap { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
-<body>
+<body id="top">
 
-<!-- Shader background -->
-<iframe id="shader-bg" src="shader-background.html?shader=mercury" loading="eager" title="background"></iframe>
-
-<div id="page-content">
-
-<!-- CURSOR RING -->
-
-<!-- NAV -->
-<nav>
-  <a href="#" class="nav-logo">1Cut<span>.</span></a>
-  <div class="nav-right">
-    <a href="#services" class="nav-link">Services</a>
-    <a href="#work" class="nav-link">Work</a>
-    <a href="#contact" class="nav-cta">Start a Project</a>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-label" id="hero-label">
-    Post-Production Studio
-  </div>
-
-  <h1 class="hero-headline">
-    <span class="hero-line"><span class="hero-line-inner" id="hl1">One Cut.</span></span>
-    <span class="hero-line"><span class="hero-line-inner accent" id="hl2">No Misses.</span></span>
-  </h1>
-
-  <p class="hero-sub" id="hero-sub">
-    <strong>1Cut Media</strong> delivers post-production for YouTube creators and brands
-    who treat their content like a product — not an afterthought.
-  </p>
-
-  <div class="hero-buttons" id="hero-buttons">
-    <a href="#contact" class="hero-btn-primary">Start a project <span class="arrow">→</span></a>
-    <a href="#work" class="hero-btn-secondary">See work</a>
-  </div>
-</section>
-
-<!-- MARQUEE -->
-<div class="marquee-strip">
-  <div class="marquee-track">
-    <!-- Repeated twice for seamless loop -->
-    <div class="marquee-item">Long Form Editing <span>·</span></div>
-    <div class="marquee-item">Short Form Editing <span>·</span></div>
-    <div class="marquee-item">Podcast Editing <span>·</span></div>
-    <div class="marquee-item">1Cut Media <span>·</span></div>
-    <div class="marquee-item">YouTube Creators <span>·</span></div>
-    <div class="marquee-item">Brands <span>·</span></div>
-    <div class="marquee-item">Post-Production <span>·</span></div>
-    <div class="marquee-item">Elite Editing <span>·</span></div>
-    <div class="marquee-item">Long Form Editing <span>·</span></div>
-    <div class="marquee-item">Short Form Editing <span>·</span></div>
-    <div class="marquee-item">Podcast Editing <span>·</span></div>
-    <div class="marquee-item">1Cut Media <span>·</span></div>
-    <div class="marquee-item">YouTube Creators <span>·</span></div>
-    <div class="marquee-item">Brands <span>·</span></div>
-    <div class="marquee-item">Post-Production <span>·</span></div>
-    <div class="marquee-item">Elite Editing <span>·</span></div>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="about-inner">
-    <div class="about-left reveal">
-      <div class="about-eyebrow">What we are</div>
-      <div class="about-stat">Boutique<span>.</span></div>
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="#top" class="wordmark" aria-label="1Cut Media, home">1cut<i>.</i></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-ink btn-sm">Start a project</a>
+      </nav>
+      <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-    <div class="about-right">
-      <p class="about-statement reveal" style="transition-delay:0.1s">
-        We don't work with everyone.<br>We work with the right people.
-      </p>
-      <p class="about-body reveal" style="transition-delay:0.18s">
-        1Cut Media is a selective post-production studio. We partner with a small roster of YouTube creators and forward-thinking brands who understand that great editing isn't a cost — it's a competitive advantage.
-      </p>
-    </div>
-  </div>
-</section>
+  </header>
 
-<!-- SERVICES -->
-<section id="services">
-  <div class="section-tag reveal">Services</div>
-
-  <div class="services-list">
-
-    <div class="service-item reveal" style="transition-delay:0.05s">
-      <div class="service-num">01</div>
-      <div class="service-body">
-        <div class="service-name">Long Form</div>
-        <div class="service-desc">Deep storytelling. Precise pacing. Every second earns its place — from the hook to the final frame.</div>
-      </div>
-      <div class="service-arrow">↗</div>
-    </div>
-
-    <div class="service-item reveal" style="transition-delay:0.1s">
-      <div class="service-num">02</div>
-      <div class="service-body">
-        <div class="service-name">Short Form</div>
-        <div class="service-desc">Hooks that hold. Cuts that count. Engineered for the scroll, designed to stop it.</div>
-      </div>
-      <div class="service-arrow">↗</div>
-    </div>
-
-    <div class="service-item reveal" style="transition-delay:0.15s">
-      <div class="service-num">03</div>
-      <div class="service-body">
-        <div class="service-name">Podcast</div>
-        <div class="service-desc">Clean audio, sharp sequencing, and production that reflects the quality of your conversation.</div>
-      </div>
-      <div class="service-arrow">↗</div>
-    </div>
-
-  </div>
-</section>
-
-<!-- WORK -->
-<section id="work">
-  <div class="work-header">
-    <div class="work-title reveal">Recent<br>Work</div>
-    <div class="work-note reveal" style="transition-delay:0.1s">
-      Trusted by <strong style="color:var(--fg)">Corbin Brown</strong>.
-      <div class="work-tags">
-        <span class="work-tag">AI & Software</span>
-        <span class="work-tag">YouTube Creator</span>
-        <span class="work-tag work-tag--accent" id="cb-subs">180K+ Subscribers</span>
-      </div>
+  <div id="menu" class="menu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Start a project</a>
+    </nav>
+    <div class="menu-foot">
+      <a href="mailto:noah@1cutmedia.com">noah@1cutmedia.com</a>
+      <span>Fresno, California</span>
     </div>
   </div>
 
-  <div class="work-grid">
-
-    <a class="work-card work-card--live reveal" href="https://www.youtube.com/watch?v=RZPRivY5lVw" target="_blank" rel="noopener" style="transition-delay:0.05s">
-      <div class="work-card-bg" style="background-image:url('https://img.youtube.com/vi/RZPRivY5lVw/maxresdefault.jpg')"></div>
-      <div class="work-card-noise"></div>
-      <div class="work-card-info">
-        <div class="work-card-views"><span class="vc" data-vid="RZPRivY5lVw"></span></div>
-        <div class="work-card-label">Long Form · Corbin Brown</div>
-        <div class="work-card-title" data-vid-title="RZPRivY5lVw">Cursor Just Killed Every AI Coding Tool</div>
-      </div>
-    </a>
-
-    <a class="work-card work-card--live reveal" href="https://www.youtube.com/watch?v=FTHP4DnyYE4" target="_blank" rel="noopener" style="transition-delay:0.1s">
-      <div class="work-card-bg" style="background-image:url('https://img.youtube.com/vi/FTHP4DnyYE4/maxresdefault.jpg')"></div>
-      <div class="work-card-noise"></div>
-      <div class="work-card-info">
-        <div class="work-card-views"><span class="vc" data-vid="FTHP4DnyYE4"></span></div>
-        <div class="work-card-label">Long Form · Corbin Brown</div>
-        <div class="work-card-title" data-vid-title="FTHP4DnyYE4">The Only Guide to Getting Paid for Your Apps You&#39;ll Ever Need</div>
-      </div>
-    </a>
-
-    <a class="work-card work-card--live reveal" href="https://www.youtube.com/watch?v=-tz6TAY5pdQ" target="_blank" rel="noopener" style="transition-delay:0.15s">
-      <div class="work-card-bg" style="background-image:url('https://img.youtube.com/vi/-tz6TAY5pdQ/maxresdefault.jpg')"></div>
-      <div class="work-card-noise"></div>
-      <div class="work-card-info">
-        <div class="work-card-views"><span class="vc" data-vid="-tz6TAY5pdQ"></span></div>
-        <div class="work-card-label">Long Form · Corbin Brown</div>
-        <div class="work-card-title" data-vid-title="-tz6TAY5pdQ">Claude Code Explained in 20 Minutes (for beginners)</div>
-      </div>
-    </a>
-
-    <a class="work-card work-card--live reveal" href="https://www.youtube.com/watch?v=G7OnoWVb0Yw" target="_blank" rel="noopener" style="transition-delay:0.2s">
-      <div class="work-card-bg" style="background-image:url('https://img.youtube.com/vi/G7OnoWVb0Yw/maxresdefault.jpg')"></div>
-      <div class="work-card-noise"></div>
-      <div class="work-card-info">
-        <div class="work-card-views"><span class="vc" data-vid="G7OnoWVb0Yw"></span></div>
-        <div class="work-card-label">Long Form · Corbin Brown</div>
-        <div class="work-card-title" data-vid-title="G7OnoWVb0Yw">How To Build a Real App with AI in 6 hours</div>
-      </div>
-    </a>
-
-    <a class="work-card work-card--live reveal" href="https://www.youtube.com/watch?v=htOMgqt7SV4" target="_blank" rel="noopener" style="transition-delay:0.25s">
-      <div class="work-card-bg" style="background-image:url('https://img.youtube.com/vi/htOMgqt7SV4/maxresdefault.jpg')"></div>
-      <div class="work-card-noise"></div>
-      <div class="work-card-info">
-        <div class="work-card-views"><span class="vc" data-vid="htOMgqt7SV4"></span></div>
-        <div class="work-card-label">Long Form · Corbin Brown</div>
-        <div class="work-card-title" data-vid-title="htOMgqt7SV4">How To Build Your First App with AI - Lesson 1 (tech stack)</div>
-      </div>
-    </a>
-
-  </div>
-
-  <!-- LAKESHOWYO -->
-  <div class="client-divider reveal"></div>
-
-  <div class="reveal" style="transition-delay:0.05s">
-    <div class="work-header" style="margin-bottom: 32px;">
-      <div class="work-title" style="font-size: clamp(24px, 3vw, 44px); line-height:1;">Also on<br>Twitter / X</div>
-      <div class="work-note">
-        Worked with <strong style="color:var(--fg)">@LakeShowYo</strong>.
-        <div class="work-tags">
-          <span class="work-tag">Twitter / X</span>
-          <span class="work-tag">NBA Content</span>
-          <span class="work-tag work-tag--accent">500K+ Followers</span>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap grid12">
+        <div class="hero-copy">
+          <h1>Video editing for creators who treat their channel like a product.</h1>
+        </div>
+        <p class="hero-sub">
+          1Cut Media is a small post-production studio in Fresno, California. Long-form, short-form and
+          podcast editing for YouTube creators and brands, with a roster kept short so every cut gets the same hands.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-ink">Start a project</a>
+          <a href="#work" class="textlink">See recent uploads</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>Long form</strong>, short form, podcast</span>
+          <span>Trusted by <strong>Corbin Brown</strong>, <span id="hero-subs">180K+</span> subscribers</span>
+          <span><strong>Replies</strong> within a day</span>
         </div>
       </div>
-    </div>
-
-    <a class="lsy-card" href="https://twitter.com/LakeShowYo" target="_blank" rel="noopener">
-      <img class="lsy-avatar" src="https://unavatar.io/twitter/LakeShowYo" alt="@LakeShowYo avatar">
-      <div class="lsy-info">
-        <div class="lsy-name">LakeShowYo</div>
-        <div class="lsy-handle">@LakeShowYo</div>
-        <div class="lsy-meta">500K+ Followers · Twitter / X</div>
+      <div class="strip-wrap" aria-label="Recent uploads">
+        <div class="strip" id="strip"></div>
       </div>
-      <div class="lsy-arrow">↗</div>
-    </a>
-    <p class="lsy-quote">"1Cut Media was a game changer for my page. They came in with a real strategy and the editing to back it up. The growth spoke for itself."</p>
-    <p class="lsy-quote-attr">— @LakeShowYo</p>
-  </div>
+      <div class="wrap"><p class="strip-note">Recent uploads cut by 1Cut Media. View counts update live from YouTube.</p></div>
+    </section>
 
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="contact-inner">
-
-    <div class="contact-left">
-      <div class="section-tag reveal">Get in Touch</div>
-      <h2 class="contact-title reveal" style="transition-delay:0.08s">
-        Let's talk<br>about your<br><span style="display:inline-block; padding-bottom:16px; color:var(--accent);">next project.</span>
-      </h2>
-      <p class="contact-desc reveal" style="transition-delay:0.14s">
-        Tell us about what you're building. We respond to every inquiry within 24 hours.
-      </p>
-      <div class="contact-detail reveal" style="transition-delay:0.2s">
-        <div class="contact-detail-item">
-          <span class="contact-detail-label">Email</span>
-          <a href="mailto:noah@1cutmedia.com" class="contact-detail-val">noah@1cutmedia.com</a>
+    <!-- Work -->
+    <section id="work">
+      <div class="wrap">
+        <div class="grid12 sec-head">
+          <h2>Recent work</h2>
+          <p>Long-form videos for Corbin Brown's channel on AI and software, each one cut end to end by 1Cut Media. Open any of them and watch the pacing.</p>
+        </div>
+        <div class="work-grid" id="work-grid"></div>
+        <div class="channel">
+          <span><strong>Corbin Brown</strong>, AI and software, YouTube</span>
+          <span id="cb-subs">180K+ subscribers</span>
         </div>
       </div>
+    </section>
 
-      <div class="meet-divider reveal" style="transition-delay:0.26s">
-        <span>or</span>
+    <!-- Testimonial -->
+    <section id="quote">
+      <div class="wrap grid12 quote-grid">
+        <blockquote>“1Cut Media was a game changer for my page. They came in with a real strategy and the editing to back it up. The growth spoke for itself.”</blockquote>
+        <a class="quote-who" href="https://twitter.com/LakeShowYo" target="_blank" rel="noopener noreferrer">
+          <img src="https://unavatar.io/twitter/LakeShowYo" alt="" width="52" height="52" loading="lazy">
+          <span><span class="n">LakeShowYo</span><br><span class="h">NBA content on X, 500K+ followers</span></span>
+        </a>
       </div>
+    </section>
 
-      <a
-        href="https://calendar.google.com/calendar/r/eventedit?add=noah@1cutmedia.com&text=Meeting+with+1Cut+Media"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="meet-btn reveal"
-        style="transition-delay:0.3s"
-      >
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h7A2.5 2.5 0 0 1 15 6.5v4.25l4.5-3v8.5l-4.5-3V17.5A2.5 2.5 0 0 1 12.5 20h-7A2.5 2.5 0 0 1 3 17.5v-11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-        </svg>
-        Schedule a Google Meet
-      </a>
-    </div>
-
-    <div class="reveal" style="transition-delay:0.1s">
-      <form
-        class="contact-form"
-        id="intake-form"
-        action="https://formspree.io/f/myknjrqb"
-        method="POST"
-      >
-        <input type="hidden" name="_subject" value="New Project Inquiry — 1Cut Media">
-
-        <div class="form-row">
-          <div class="form-field">
-            <label>Your Name</label>
-            <input type="text" name="name" placeholder="Noah" required>
+    <!-- Services -->
+    <section id="services">
+      <div class="wrap">
+        <div class="grid12 sec-head">
+          <h2>What we edit</h2>
+          <p>Three formats, one standard: nothing on screen that doesn't earn its place.</p>
+        </div>
+        <div class="svc-list">
+          <div class="grid12 svc">
+            <h3>Long form</h3>
+            <p>Full YouTube videos from raw footage to upload-ready. Story structure, pacing, on-screen text, b-roll and sound, with the hook built in the first ten seconds.</p>
+            <ul><li>Structure and pacing</li><li>Graphics and text</li><li>Sound and music</li></ul>
           </div>
-          <div class="form-field">
-            <label>Channel or Brand</label>
-            <input type="text" name="channel" placeholder="@YourChannel" required>
+          <div class="grid12 svc">
+            <h3>Short form</h3>
+            <p>Reels, Shorts and TikToks cut from your long form or shot on their own. Captions, reframes to vertical, and a first second that stops the scroll.</p>
+            <ul><li>Vertical reframes</li><li>Captions</li><li>Batches per week</li></ul>
+          </div>
+          <div class="grid12 svc">
+            <h3>Podcast</h3>
+            <p>Multi-camera switching, audio cleanup and a clean full episode, plus the clips that bring people to it.</p>
+            <ul><li>Multicam</li><li>Audio cleanup</li><li>Clips for social</li></ul>
           </div>
         </div>
 
-        <div class="form-field">
-          <label>Service Needed</label>
-          <select name="service" required>
-            <option value="" disabled selected>Select a service</option>
-            <option value="Long Form Editing">Long Form Editing</option>
-            <option value="Short Form Editing">Short Form Editing</option>
-            <option value="Podcast Editing">Podcast Editing</option>
-          </select>
+        <div class="grid12 sec-head" style="margin-top: clamp(4rem, 8vw, 7rem); margin-bottom: 0;">
+          <h2>How it works</h2>
+          <p>Send footage, get a cut back, give notes with timestamps, upload. Turnaround is agreed per project before we start.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><h3>Share footage</h3><p>A Drive or Dropbox link, your brief, and any references for the style you want.</p></div>
+          <div class="step"><span class="n">2</span><h3>First cut</h3><p>A full edit on a private link, not a rough assembly. Graphics, sound and pacing already in.</p></div>
+          <div class="step"><span class="n">3</span><h3>Notes</h3><p>Timestamped notes, one round included. Changes come back fast because the project is already built right.</p></div>
+          <div class="step"><span class="n">4</span><h3>Upload</h3><p>Final export in your channel's specs, with the shorts cut from it if they're part of the plan.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="wrap grid12 about-grid">
+        <h2>Small on purpose.</h2>
+        <div class="about-body">
+          <p>1Cut Media is run by Noah Gill. The roster stays short so the same person who learns your style is the one cutting every video, and so a note you give once stays fixed.</p>
+          <p>Most of the work is long-form YouTube for creators in tech and business, with shorts and podcasts alongside. If your channel is at the point where editing is the bottleneck, that's the conversation to have.</p>
+        </div>
+        <ul class="facts">
+          <li><span>Based in</span><span>Fresno, California</span></li>
+          <li><span>Working with</span><span>YouTube creators and brands</span></li>
+          <li><span>Also</span><a href="https://1cutnoah.com" target="_blank" rel="noopener noreferrer">Web design, 1cutnoah.com</a></li>
+          <li><span>Replies</span><span>Within one business day</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="wrap grid12 contact-grid">
+        <div class="contact-intro">
+          <h2>Start a project.</h2>
+          <p>Tell us about the channel, the format and the volume you're after. You'll get a reply within a day with how we'd approach it and what it costs.</p>
+          <div class="direct">
+            <a class="mail" href="mailto:noah@1cutmedia.com">noah@1cutmedia.com</a>
+            <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/r/eventedit?add=noah@1cutmedia.com&text=Meeting+with+1Cut+Media" target="_blank" rel="noopener noreferrer">Book a Google Meet</a>
+          </div>
         </div>
 
-        <div class="form-field">
-          <label>Project Description</label>
-          <textarea name="description" placeholder="Tell us about your content, style, and what you're looking for…" required></textarea>
-        </div>
-
-        <div class="form-row">
-          <div class="form-field">
-            <label>Budget Range</label>
-            <select name="budget" required>
-              <option value="" disabled selected>Select range</option>
-              <option value="Under $500/mo">Under $500 / mo</option>
-              <option value="$500–$1,500/mo">$500 – $1,500 / mo</option>
-              <option value="$1,500–$3,000/mo">$1,500 – $3,000 / mo</option>
-              <option value="$3,000+/mo">$3,000+ / mo</option>
-              <option value="One-time project">One-time project</option>
+        <form class="form" id="intake-form" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New project inquiry — 1Cut Media">
+          <div class="row2">
+            <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="f-channel">Channel or brand</label><input id="f-channel" name="channel" type="text" placeholder="@yourchannel" required></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field">
+              <label for="f-service">What do you need?</label>
+              <select id="f-service" name="service" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>Long-form editing</option>
+                <option>Short-form editing</option>
+                <option>Podcast editing</option>
+                <option>A mix</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-budget">Monthly budget</label>
+            <select id="f-budget" name="budget" required>
+              <option value="" disabled selected>Choose a range</option>
+              <option>Under $500 / month</option>
+              <option>$500 to $1,500 / month</option>
+              <option>$1,500 to $3,000 / month</option>
+              <option>$3,000+ / month</option>
+              <option>One-time project</option>
             </select>
           </div>
-          <div class="form-field">
-            <label>Email Address</label>
-            <input type="email" name="email" placeholder="you@domain.com" required>
+          <div class="field">
+            <label for="f-desc">About the channel</label>
+            <textarea id="f-desc" name="description" placeholder="What you make, how often you upload, and a link to a video that shows the style you're after." required></textarea>
           </div>
+          <div class="hp" aria-hidden="true">
+            <label for="f-gotcha">Leave empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            <label for="f-site">Website</label><input id="f-site" name="company_site" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form-err" id="form-err">The message didn't go through. Email noah@1cutmedia.com directly and we'll take it from there.</p>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-ink" id="submit-btn">Send</button>
+            <small>Replies within one business day.</small>
+          </div>
+        </form>
+        <div class="sent" id="form-success" role="status">
+          <h3>Sent.</h3>
+          <p>We'll reply within a day with how we'd approach it and what it costs.</p>
         </div>
-
-        <div class="form-submit">
-          <p class="form-note">We typically respond<br>within 24 hours.</p>
-          <button type="submit" class="submit-btn" id="submit-btn">
-            Send Inquiry <span class="btn-arrow">↗</span>
-          </button>
-        </div>
-      </form>
-
-      <div class="form-success" id="form-success">
-        <div class="form-success-icon">✦</div>
-        <h3>We got it.</h3>
-        <p>Thanks for reaching out. We'll be in touch within 24 hours.</p>
       </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a href="#top" class="wordmark">1cut<i>.</i></a>
+      <nav aria-label="Footer">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://1cutnoah.com" target="_blank" rel="noopener noreferrer">1cutnoah.com</a>
+      </nav>
+      <span>© <span id="year">2026</span> 1Cut Media, Fresno, California</span>
     </div>
+  </footer>
 
-  </div>
-</section>
+  <script>
+    // ── Work data (titles are fallbacks; the YouTube API overwrites them when it answers) ──
+    const videos = [
+      { id: 'RZPRivY5lVw', title: 'Cursor Just Killed Every AI Coding Tool' },
+      { id: 'FTHP4DnyYE4', title: "The Only Guide to Getting Paid for Your Apps You'll Ever Need" },
+      { id: '-tz6TAY5pdQ', title: 'Claude Code Explained in 20 Minutes (for beginners)' },
+      { id: 'G7OnoWVb0Yw', title: 'How To Build a Real App with AI in 6 hours' },
+      { id: 'htOMgqt7SV4', title: 'How To Build Your First App with AI - Lesson 1 (tech stack)' },
+    ];
+    const thumb = id => `https://img.youtube.com/vi/${id}/maxresdefault.jpg`;
+    const watch = id => `https://www.youtube.com/watch?v=${id}`;
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">1Cut<span>.</span></div>
-  <div class="footer-center">© 2026 1Cut Media. All rights reserved.</div>
-  <div class="footer-right">
-    <a href="mailto:noah@1cutmedia.com" class="footer-link">Email</a>
-    <a href="#contact" class="footer-link">Start a Project</a>
-  </div>
-</footer>
+    // Filmstrip: list doubled so a -50% translate loops seamlessly
+    document.getElementById('strip').innerHTML = [...videos, ...videos].map((v, i) =>
+      `<a href="${watch(v.id)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="${i >= videos.length}">
+         <img src="${thumb(v.id)}" alt="${i < videos.length ? v.title : ''}" width="1280" height="720" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">
+       </a>`).join('');
 
-<script>
+    // Work grid
+    document.getElementById('work-grid').innerHTML = videos.map(v =>
+      `<a href="${watch(v.id)}" target="_blank" rel="noopener noreferrer">
+         <figure>
+           <div class="shot"><img src="${thumb(v.id)}" alt="" width="1280" height="720" loading="lazy" decoding="async"></div>
+           <figcaption>
+             <h3 data-vid-title="${v.id}">${v.title}</h3>
+             <div class="meta"><span>Long form, Corbin Brown</span><span class="vc" data-vid="${v.id}"></span></div>
+           </figcaption>
+         </figure>
+       </a>`).join('');
 
-// ── HERO ENTRANCE ──
-window.addEventListener('load', () => {
-  setTimeout(() => {
-    document.getElementById('hero-label').classList.add('visible');
-    document.getElementById('hl1').classList.add('visible');
-    document.getElementById('hl2').classList.add('visible');
-    document.getElementById('hero-sub').classList.add('visible');
-    document.getElementById('hero-buttons').classList.add('visible');
-  }, 80);
-});
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Entrance only once the page is actually painting frames
+    requestAnimationFrame(() => document.documentElement.classList.add('ready'));
+    // Safety: whatever happens to frame timing, the hero is fully shown within two seconds
+    setTimeout(() => document.documentElement.classList.add('settled'), 1800);
 
-// ── SCROLL REVEAL ──
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      // For reveal-line-inner children
-      entry.target.querySelectorAll('.reveal-line-inner').forEach(el => {
-        el.classList.add('visible');
-      });
-    }
-  });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    // ── Nav state + mobile menu ──
+    const nav = document.getElementById('nav'), burger = document.getElementById('burger'), menu = document.getElementById('menu');
+    let menuOpen = false;
+    const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8 || menuOpen);
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    const setMenu = open => {
+      menuOpen = open;
+      menu.classList.toggle('is-open', open); burger.classList.toggle('is-open', open);
+      menu.setAttribute('aria-hidden', String(!open)); burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      document.body.style.overflow = open ? 'hidden' : '';
+      onScroll();
+    };
+    burger.addEventListener('click', () => setMenu(!menuOpen));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-// ── FORM SUBMIT ──
-const form    = document.getElementById('intake-form');
-const success = document.getElementById('form-success');
-const submitBtn = document.getElementById('submit-btn');
-
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  submitBtn.disabled = true;
-  submitBtn.textContent = 'Sending…';
-
-  try {
-    const res = await fetch(form.action, {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
-    });
-
-    if (res.ok) {
-      form.style.display = 'none';
-      success.classList.add('show');
-    } else {
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = 'Try Again <span class="btn-arrow">↗</span>';
-    }
-  } catch {
-    submitBtn.disabled = false;
-    submitBtn.innerHTML = 'Try Again <span class="btn-arrow">↗</span>';
-  }
-});
-
-// ── YOUTUBE STATS ──
-(async function fetchYouTubeStats() {
-  const ids = ['G7OnoWVb0Yw', '-tz6TAY5pdQ', 'FTHP4DnyYE4', 'htOMgqt7SV4', 'RZPRivY5lVw'];
-  const key  = 'AIzaSyC0xicxlYo4uS5Lo7ibMK0K3rwpOJnOgZw';
-  try {
-    // Video stats + titles
-    const res  = await fetch(`https://www.googleapis.com/youtube/v3/videos?id=${ids.join(',')}&key=${key}&part=statistics,snippet`);
-    const data = await res.json();
-    let channelId = null;
-    data.items.forEach(item => {
-      if (!channelId) channelId = item.snippet.channelId;
-      const count = parseInt(item.statistics.viewCount);
-      const views = count >= 1000000
-        ? (count / 1000000).toFixed(1).replace(/\.0$/, '') + 'M views'
-        : count >= 1000
-        ? Math.floor(count / 1000) + 'K views'
-        : count + ' views';
-      const vcEl = document.querySelector(`.vc[data-vid="${item.id}"]`);
-      if (vcEl) vcEl.textContent = views;
-      const titleEl = document.querySelector(`[data-vid-title="${item.id}"]`);
-      if (titleEl) titleEl.textContent = item.snippet.title;
-    });
-    // Channel subscriber count
-    if (channelId) {
-      const chanRes  = await fetch(`https://www.googleapis.com/youtube/v3/channels?id=${channelId}&key=${key}&part=statistics`);
-      const chanData = await chanRes.json();
-      const subs = parseInt(chanData.items[0]?.statistics?.subscriberCount || 0);
-      const subsStr = subs >= 1000000
-        ? (subs / 1000000).toFixed(1).replace(/\.0$/, '') + 'M Subscribers'
-        : subs >= 1000
-        ? Math.floor(subs / 1000) + 'K Subscribers'
-        : subs + ' Subscribers';
-      const subEl = document.getElementById('cb-subs');
-      if (subEl) subEl.textContent = subsStr;
-    }
-  } catch(e) {
-    document.querySelectorAll('.vc').forEach(el => el.textContent = '');
-    document.querySelectorAll('[data-vid-title]').forEach(el => el.textContent = 'Corbin Brown');
-  }
-})();
-
-// ── SMOOTH HASH SCROLL ──
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const target = document.querySelector(a.getAttribute('href'));
-    if (target) {
+    // ── Form: Formspree with the usual gate (assembled endpoint, two honeypots, 4 s floor) ──
+    const form = document.getElementById('intake-form'), success = document.getElementById('form-success'),
+          submitBtn = document.getElementById('submit-btn'), err = document.getElementById('form-err');
+    const endpoint = ['https://formspree.io/f/', 'mykn', 'jrqb'].join('');
+    const opened = Date.now();
+    const showSent = () => { form.style.display = 'none'; success.style.display = 'block'; };
+    form.addEventListener('submit', async e => {
       e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  });
-});
-</script>
+      if (!form.reportValidity()) return;
+      const fd = new FormData(form);
+      if (Date.now() - opened < 4000 || fd.get('_gotcha') || fd.get('company_site')) { showSent(); return; }
+      submitBtn.disabled = true; submitBtn.textContent = 'Sending'; err.style.display = 'none';
+      try {
+        const res = await fetch(endpoint, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } });
+        if (res.ok) showSent(); else throw new Error(String(res.status));
+      } catch {
+        submitBtn.disabled = false; submitBtn.textContent = 'Send'; err.style.display = 'block';
+      }
+    });
 
-</div><!-- /page-content -->
+    // ── Live YouTube numbers (key is referrer-locked to 1cutmedia.com; elsewhere it 403s and the fallbacks stay) ──
+    (async () => {
+      const ids = videos.map(v => v.id), key = 'AIzaSyC0xicxlYo4uS5Lo7ibMK0K3rwpOJnOgZw';
+      const fmt = (n, word) => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M ' + word
+                  : n >= 1e3 ? Math.floor(n / 1e3) + 'K ' + word : n + ' ' + word;
+      try {
+        const res = await fetch(`https://www.googleapis.com/youtube/v3/videos?id=${ids.join(',')}&key=${key}&part=statistics,snippet`);
+        if (!res.ok) return;
+        const data = await res.json();
+        let channelId = null;
+        (data.items || []).forEach(item => {
+          channelId = channelId || item.snippet.channelId;
+          const vc = document.querySelector(`.vc[data-vid="${item.id}"]`);
+          if (vc) vc.textContent = fmt(parseInt(item.statistics.viewCount), 'views');
+          const t = document.querySelector(`[data-vid-title="${item.id}"]`);
+          if (t) t.textContent = item.snippet.title;
+        });
+        if (!channelId) return;
+        const ch = await fetch(`https://www.googleapis.com/youtube/v3/channels?id=${channelId}&key=${key}&part=statistics`);
+        if (!ch.ok) return;
+        const chData = await ch.json();
+        const subs = parseInt(chData.items?.[0]?.statistics?.subscriberCount || 0);
+        if (subs >= 1000) {
+          document.getElementById('cb-subs').textContent = fmt(subs, 'subscribers');
+          document.getElementById('hero-subs').textContent = fmt(subs, '').trim();
+        }
+      } catch { /* fallbacks already on the page */ }
+    })();
+  </script>
 </body>
 </html>
