@@ -85,7 +85,7 @@
     h1, h2, h3 { font-weight: 500; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
     p { text-wrap: pretty; }
     a { color: inherit; }
-    img { max-width: 100%; }
+    img { max-width: 100%; height: auto; }
     :focus-visible { outline: 2px solid var(--iris); outline-offset: 3px; border-radius: 2px; }
     ::selection { background: var(--iris-soft); color: var(--ink); }
 
@@ -125,6 +125,8 @@
     .nav-links { display: flex; align-items: center; gap: clamp(1.25rem, 2.4vw, 2.25rem); }
     .nav-links a:not(.btn) { font-size: .9375rem; color: var(--ink-2); text-decoration: none; transition: color .2s; }
     .nav-links a:not(.btn):hover { color: var(--ink); }
+    .nav-cta { display: none; transition: opacity .2s; }
+    .nav.menu-open .nav-cta { opacity: 0; pointer-events: none; }
     .nav-burger { display: none; background: none; border: 0; width: 44px; height: 44px; margin-right: -10px; color: var(--ink); cursor: pointer; }
     .nav-burger span { display: block; width: 22px; height: 1.5px; background: currentColor; margin: 0 auto; transition: transform .25s, opacity .2s; }
     .nav-burger span + span { margin-top: 6px; }
@@ -138,8 +140,11 @@
     .menu nav { display: flex; flex-direction: column; }
     .menu nav a { font-size: clamp(2.25rem, 10vw, 3.5rem); font-weight: 500; letter-spacing: -.03em; line-height: 1.1; text-decoration: none;
       padding: .75rem 0; border-bottom: 1px solid var(--line); }
-    .menu-foot { color: var(--ink-2); font-size: .9375rem; display: grid; gap: .25rem; }
-    .menu-foot a { text-decoration: none; }
+    .menu nav a.menu-cta { margin-top: 1.5rem; align-self: flex-start; font-size: 1.0625rem; font-weight: 500; letter-spacing: -.005em; line-height: 1;
+      padding: 0 1.5rem; height: 3.125rem; display: inline-flex; align-items: center; border: 0; border-radius: 999px; background: var(--ink); color: var(--paper); }
+    .menu-foot { color: var(--ink-2); font-size: 1rem; display: grid; gap: .125rem; }
+    .menu-foot a { text-decoration: none; padding: .375rem 0; }
+    .menu-foot span { padding-top: .375rem; color: var(--ink-3); font-size: .9375rem; }
 
     /* Hero */
     .hero { padding-top: calc(var(--nav-h) + clamp(3.5rem, 8vw, 7rem)); padding-bottom: 0; }
@@ -150,7 +155,7 @@
     .ready .hero-sub { animation: rise .8s cubic-bezier(.2,.6,.2,1) .18s backwards; }
     .hero-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
     .ready .hero-actions { animation: rise .8s cubic-bezier(.2,.6,.2,1) .3s backwards; }
-    .hero-meta { grid-column: 1 / -1; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.25rem; border-top: 1px solid var(--line);
+    .hero-meta { margin-top: clamp(1.5rem, 3vw, 2.25rem); padding-top: 1.25rem; border-top: 1px solid var(--line);
       display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; color: var(--ink-2); font-size: .9375rem; }
     .ready .hero-meta { animation: fade .8s ease .42s backwards; }
     .hero-meta strong { color: var(--ink); font-weight: 500; }
@@ -158,7 +163,7 @@
     @keyframes fade { from { opacity: 0; } }
 
     /* Filmstrip: the real uploads, drifting left */
-    .strip-wrap { margin-top: clamp(2.5rem, 5vw, 4rem); overflow: hidden;
+    .strip-wrap { margin-top: clamp(2.5rem, 5vw, 4rem); overflow: hidden; touch-action: pan-y;
       -webkit-mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
       mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%); }
     .ready .strip-wrap { animation: fade 1.1s ease .3s backwards; }
@@ -167,7 +172,7 @@
     .strip a { display: block; width: clamp(240px, 26vw, 420px); margin-right: clamp(.75rem, 1.2vw, 1.25rem); text-decoration: none; }
     .strip img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--paper-2); }
     @keyframes strip { to { transform: translateX(-50%); } }
-    .strip-note { padding: 1rem 0 clamp(3rem, 6vw, 5rem); color: var(--ink-3); font-size: .875rem; }
+    .strip-note { margin: .75rem 0 0; padding: 0 0 clamp(3rem, 6vw, 5rem); color: var(--ink-3); font-size: .875rem; }
 
     /* Work */
     .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 3.5vw, 3rem) clamp(1.25rem, 2.2vw, 2rem); }
@@ -270,18 +275,60 @@
     @media (max-width: 899px) {
       :root { --nav-h: 56px; }
       .nav-links { display: none; }
-      .nav-burger { display: block; }
+      .nav-cta { display: inline-flex; margin-left: auto; height: 2.25rem; padding: 0 .9375rem; font-size: .875rem; }
+      .nav-burger { display: block; flex: none; }
+      .hero { padding-top: calc(var(--nav-h) + clamp(2rem, 6vw, 3.5rem)); }
       .hero-sub { grid-column: 1 / -1; }
+      .strip-wrap { margin-top: 2.5rem; }
+      .strip a { width: clamp(240px, 66vw, 340px); }
       .steps { grid-template-columns: 1fr 1fr; }
       .svc p { grid-column: 1 / -1; }
       .svc ul { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: .5rem; }
-      .strip a { width: clamp(220px, 58vw, 320px); }
     }
     @media (max-width: 639px) {
-      .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
-      .steps { grid-template-columns: 1fr; }
-      .row2 { grid-template-columns: 1fr; }
-      .work-grid { grid-template-columns: 1fr; }
+      section { padding-block: 4rem; }
+      .sec-head { margin-bottom: 2rem; row-gap: .875rem; }
+      .sec-head h2 { font-size: 2rem; }
+      .hero h1 { font-size: 2.5rem; margin-bottom: 1.25rem; }
+      .hero-sub { font-size: 1.0625rem; margin-bottom: 1.75rem; }
+      .hero-actions { gap: 1rem 1.25rem; }
+      .hero-actions .btn { flex: 1 1 auto; justify-content: center; height: 3.125rem; font-size: 1rem; }
+      .hero-meta { flex-direction: column; gap: .5rem; padding-top: 1rem; font-size: 1rem; }
+      .strip-note { padding-bottom: 2.5rem; }
+      .work-grid { grid-template-columns: 1fr; gap: 2.25rem; }
+      .work-grid h3 { font-size: 1.1875rem; }
+      .channel { flex-direction: column; align-items: flex-start; gap: .25rem; }
+      .quote-grid blockquote { font-size: 1.5rem; }
+      .svc { padding: 1.75rem 0; }
+      .svc h3 { font-size: 1.5rem; }
+      .svc ul { font-size: .875rem; }
+      .steps { grid-template-columns: 1fr; gap: 1.75rem; margin-top: 2rem; }
+      .step { padding-top: 1rem; }
+      .step h3 { font-size: 1.25rem; margin-top: .375rem; }
+      .about-grid { row-gap: 1.75rem; }
+      .about-grid h2 { font-size: 2rem; }
+      .facts { max-width: none; }
+      .facts li { flex-wrap: wrap; row-gap: .125rem; }
+      .facts li span:last-child, .facts li a { text-align: right; margin-left: auto; }
+      .contact-grid { row-gap: 2.25rem; }
+      .contact-intro h2 { font-size: 2.25rem; }
+      .direct { gap: .875rem; }
+      .direct a.mail { font-size: 1.125rem; padding: .125rem 0; }
+      .direct .btn { height: 2.75rem; padding: 0 1.25rem; font-size: .9375rem; }
+      .form { gap: 1.125rem; }
+      .row2 { grid-template-columns: 1fr; gap: 1.125rem; }
+      .field textarea { min-height: 8.5rem; }
+      .form-foot { flex-direction: column; align-items: stretch; gap: .875rem; margin-top: .25rem; }
+      .form-foot .btn { justify-content: center; height: 3.125rem; font-size: 1rem; }
+      .form-foot small { text-align: center; }
+      .foot { padding: 1.75rem 0 2.25rem; }
+      .foot .wrap { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .foot nav { gap: .25rem 1.25rem; }
+      .foot a { padding: .375rem 0; display: inline-block; }
+      .menu nav a { padding: .875rem 0; }
+    }
+    @supports (padding: max(0px)) {
+      .wrap { padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right)); }
     }
     /* After the entrance (or if frames never ran), nothing stays animated */
     .settled .hero h1, .settled .hero-sub, .settled .hero-actions, .settled .hero-meta, .settled .strip-wrap { animation: none; }
@@ -305,6 +352,7 @@
         <a href="#about">About</a>
         <a href="#contact" class="btn btn-ink btn-sm">Start a project</a>
       </nav>
+      <a href="#contact" class="btn btn-ink btn-sm nav-cta" id="nav-cta">Start a project</a>
       <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
         <span></span><span></span><span></span>
       </button>
@@ -316,7 +364,7 @@
       <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="#about">About</a>
-      <a href="#contact">Start a project</a>
+      <a href="#contact" class="menu-cta">Start a project</a>
     </nav>
     <div class="menu-foot">
       <a href="mailto:noah@1cutmedia.com">noah@1cutmedia.com</a>
@@ -339,16 +387,18 @@
           <a href="#contact" class="btn btn-ink">Start a project</a>
           <a href="#work" class="textlink">See recent uploads</a>
         </div>
+      </div>
+      <div class="strip-wrap" aria-label="Recent uploads">
+        <div class="strip" id="strip"></div>
+      </div>
+      <div class="wrap">
         <div class="hero-meta">
           <span><strong>Long form</strong>, short form, podcast</span>
           <span>Trusted by <strong>Corbin Brown</strong>, <span id="hero-subs">180K+</span> subscribers</span>
           <span><strong>Replies</strong> within a day</span>
         </div>
+        <p class="strip-note">Recent uploads cut by 1Cut Media. View counts update live from YouTube.</p>
       </div>
-      <div class="strip-wrap" aria-label="Recent uploads">
-        <div class="strip" id="strip"></div>
-      </div>
-      <div class="wrap"><p class="strip-note">Recent uploads cut by 1Cut Media. View counts update live from YouTube.</p></div>
     </section>
 
     <!-- Work -->
@@ -553,7 +603,7 @@
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
     const setMenu = open => {
       menuOpen = open;
-      menu.classList.toggle('is-open', open); burger.classList.toggle('is-open', open);
+      menu.classList.toggle('is-open', open); burger.classList.toggle('is-open', open); nav.classList.toggle('menu-open', open);
       menu.setAttribute('aria-hidden', String(!open)); burger.setAttribute('aria-expanded', String(open));
       burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       document.body.style.overflow = open ? 'hidden' : '';
@@ -561,6 +611,7 @@
     };
     burger.addEventListener('click', () => setMenu(!menuOpen));
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.getElementById('nav-cta').addEventListener('click', () => setMenu(false));
 
     // ── Form: Formspree with the usual gate (assembled endpoint, two honeypots, 4 s floor) ──
     const form = document.getElementById('intake-form'), success = document.getElementById('form-success'),
